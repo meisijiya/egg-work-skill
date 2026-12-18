@@ -1,0 +1,11 @@
+# 个人求职数据默认不纳入版本控制
+简历/
+投递/
+面试速通/
+学习资料/
+.egg-work/config.json
+.egg-work/profile.json
+.egg-work/upstream.json
+.egg-work/backups/
+.egg-work/logs/
+.egg-work/iterations/
